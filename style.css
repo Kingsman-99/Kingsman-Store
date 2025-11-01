@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #cac2c2;
+  color: #f3e9e9;
+}
+
+nav {
+  background-color: #531d1d57;
+  padding: 20px 50px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* position: sticky; */
+  /* top: 0; */
+  /* z-index: 100; */
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #004225;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #7e2c2c;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.hero {
+  background: url("/img/log.jpg") no-repeat center center/cover;
+  height: 89vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+  gap: 25px;
+}
+.hero-buttons a {
+  color: #cf2b2bb0;
+}
+
+.hero-buttons a:hover {
+  color: aliceblue;
+}
+
+.img1 {
+  width: 260px;
+  height: 200px;
+  background: url(/img/classical\ navy\ suit.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 9px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img2 {
+  width: 260px;
+  height: 200px;
+  background: url(/img/agbada.jpg);
+  background-size: cover;
+   border-radius: 7px;
+}
+.img3 {
+  width: 330px;
+  height: 200px;
+  background: url(/img/blacksuit.jpg);
+  background-size: cover;
+   border-radius: 7px;
+}
+.img4 {
+  width: 320px;
+  height: 200px;
+  background: url(/img/ankara.jpg);
+  background-size: cover;
+   border-radius: 9px;
+}
+
+.collection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 40px;
+    background-color: #21302933;
+}
+
+ .product-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1200px;
+  justify-content: center;
+  margin: 20px;
+  gap: 70px; 
+ } 
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0 10px;
+ cursor: pointer;
+ border: 2px solid rgba(0, 0, 0, 0.411);
+ border-radius: 8px;
+ cursor: pointer;
+}
+.product-card h3, p {
+    text-align: center;
+}
+.product-card:hover {
+    color: rgba(165, 42, 42, 0.404);
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: #531d1d57;
+    color: black;
+    padding: 10px;
+}
