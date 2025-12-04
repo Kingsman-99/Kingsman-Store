@@ -91,68 +91,133 @@ nav {
   height: 200px;
   background: url(/img/agbada.jpg);
   background-size: cover;
-   border-radius: 7px;
+  border-radius: 7px;
 }
 .img3 {
   width: 330px;
   height: 200px;
   background: url(/img/blacksuit.jpg);
   background-size: cover;
-   border-radius: 7px;
+  border-radius: 7px;
 }
 .img4 {
   width: 320px;
   height: 200px;
   background: url(/img/ankara.jpg);
   background-size: cover;
-   border-radius: 9px;
+  border-radius: 9px;
 }
 
 .collection {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 30px 40px;
-    background-color: #21302933;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px 40px;
+  background-color: #21302933;
 }
 
- .product-container {
+.product-container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   max-width: 1200px;
   justify-content: center;
   margin: 20px;
-  gap: 70px; 
- } 
+  gap: 70px;
+}
 
 .product-card {
   display: flex;
   flex-direction: column;
   margin: 0 10px;
- cursor: pointer;
- border: 2px solid rgba(0, 0, 0, 0.411);
- border-radius: 8px;
- cursor: pointer;
+  cursor: pointer;
+  border: 2px solid rgba(0, 0, 0, 0.411);
+  border-radius: 8px;
+  cursor: pointer;
 }
-.product-card h3, p {
-    text-align: center;
+.product-card h3,
+p {
+  /* text-align: center; */
 }
 .product-card:hover {
-    color: rgba(165, 42, 42, 0.404);
+  color: rgba(165, 42, 42, 0.404);
 }
 
 .about {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 24px;
+  color: brown;
+  margin: 30px;
+  justify-content: space-around;
+}
+
+.contact {
+  width: 900px;
+  display: flex;
+  justify-content: space-between;
+  margin: 30px;
+  padding: 20px;
+  background-color: #21302933;
+  transform: translateX(500px);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  gap: 30px;
+}
+
+.contact-list {
+  margin: 10px;
+}
+
+.groups {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.field, .message {
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 8px;
+  padding: 10px;
+  border: none;
+  font-size: 14px;
+  border-radius: 9px;
+}
+
+textarea {
+  height: 140px;
+  width: 100%;
+}
+
+.send {
+  display: block;
+  background-color: black;
+  color: white;
+  border: none;
+  margin: 16px;
+  width: 96%;
+  padding: 12px 24px;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
 }
 
 
+
 footer {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    background-color: #531d1d57;
-    color: black;
-    padding: 10px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: #531d1d57;
+  color: black;
+  padding: 10px;
 }
